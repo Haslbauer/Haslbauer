@@ -1,11 +1,11 @@
 # Hi, I'm Jonathan
 
-I'm currently transitioning into software development and building my skills through practical projects.
+I'm transitioning into software development and building my skills through hands-on projects.
 
-## What I'm working on
-- Frontend development with JavaScript and React
-- Building small applications and improving code structure
-- Preparing for an apprenticeship as a software developer
+## Focus
+- JavaScript & React
+- HTML & CSS
+- Python
 
-## Projects
-You can find my projects below. I'm continuously improving them as I learn more.
+## Goal
+Preparing for an apprenticeship as a software developer (Fachinformatiker Anwendungsentwicklung).
